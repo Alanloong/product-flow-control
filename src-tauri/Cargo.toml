@@ -1,0 +1,20 @@
+[package]
+name = "product-dev-tools"
+version = "1.0.0"
+description = "产品开发流程管控工具"
+authors = ["Alan"]
+edition = "2021"
+
+[features]
+custom-protocol = []
+
+[build-dependencies]
+tauri-build = { version = "1.0", features = [] }
+
+[dependencies]
+tauri = { version = "1.0", features = [ "custom-protocol", "dialog-open", "shell-open", "dialog-save", "devtools"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rusqlite = { version = "0.31", features = ["bundled"] }
+chrono = "0.4"
+uuid = { version = "1.0", features = ["v4"] }

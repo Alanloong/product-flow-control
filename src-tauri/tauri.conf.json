@@ -1,0 +1,39 @@
+{
+  "build": {
+    "distDir": "../dist",
+    "beforeDevCommand": "npm run dev",
+    "devPath": "http://localhost:5173"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false,
+      "shell": {
+        "all": false,
+        "open": true
+      },
+      "dialog": {
+        "all": false,
+        "save": true,
+        "open": true
+      }
+    },
+    "bundle": {
+      "active": true,
+      "targets": "msi",
+      "identifier": "com.product-dev-tools",
+      "icon": [
+        "icons/icon.ico"
+      ]
+    },
+    "windows": [
+      {
+        "title": "产品开发流程管控工具",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 600,
+        "resizable": true
+      }
+    ]
+  }
+}
